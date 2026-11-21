@@ -1,0 +1,18 @@
+{
+  "model": "gemini-4-argon",
+  "thinking_level": "MEDIUM",
+  "final_checkpoint": 40,
+  "games_per_checkpoint": 10,
+  "game_concurrency": 10,
+  "base_seed": 0,
+  "max_primitive_actions": 50000,
+  "game_wall_seconds": 7200,
+  "reflection_wall_seconds": 5400,
+  "max_reflection_attempts": 7,
+  "max_output_tokens": 32768,
+  "actor_model_call_limit": null,
+  "reflection_model_call_limit": null,
+  "game_image": "nethack-llm-game:paper-nle2984b0a",
+  "agent_image": "nethack-llm-agent:1",
+  "smoke": false
+}

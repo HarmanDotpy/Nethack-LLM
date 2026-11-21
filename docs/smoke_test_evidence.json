@@ -1,0 +1,281 @@
+{
+  "utc": "2026-11-21T06:47:38.442627+00:00",
+  "status": "passed",
+  "model": "gemini-4-argon",
+  "scope": "One real shortened game, reflection, host validation, CP1 inventory projection and zero-call completed resume; not a production learning result.",
+  "raw_local_run": "/home/harman/iclr_self_improvement/nethack/gemini_argon_smoke_20261121/run_005",
+  "test_command": "NETHACK_TEST_DOCKER=1 .venv/bin/python -m pytest -q --disable-warnings",
+  "test_result": {
+    "passed": 138,
+    "skipped": 10,
+    "failed": 0,
+    "skip_scope": "Optional original native CLI/Bubblewrap and host-NLE tests; real Docker/NLE/Gemini integration is separately demonstrated here."
+  },
+  "editable_install_and_console_help_passed": true,
+  "game_metrics": {
+    "ascended": false,
+    "death_cause": null,
+    "died": false,
+    "end_reason": "smoke_cutoff",
+    "episode_return": 23.0,
+    "escaped": false,
+    "final_depth": 1,
+    "final_experience_level": 1,
+    "final_score": 23,
+    "invalid_actions": 0,
+    "max_depth": 1,
+    "max_experience_level": 1,
+    "max_score": 23,
+    "model_decisions": 16,
+    "primitive_actions": 127,
+    "quit": false,
+    "survival_time": 111
+  },
+  "model_calls": {
+    "actor": 16,
+    "reflector": 12
+  },
+  "reflection": {
+    "accepted": true,
+    "attempts": 1,
+    "inventory_sha256": {
+      ".agents/skills/safe-exploration/SKILL.md": "4918c72022e10bed9b9da01093986d4d36592d72d5ed6ac856fb2a4ef693cdc1",
+      "AGENTS.md": "83b200106b7e92f9c2459d640b6d2fa0a96997fa49456ec781f84c6e158a83ab",
+      "meta/artifacts.json": "282b985075fc43c45fddd623247401e5de0864899e9e7258593403781962455d",
+      "meta/failures.json": "afaf5a764c3ef8b4ab3f46e864b1e045f0ae8ec02eac28c380d35dde242f9138",
+      "tests/test_nh_helper.py": "333e9d4ff4489a71cf86cddd4ff52a83a285648375c0c6b98dbbc605c96d9865",
+      "tools/__init__.py": "5727ee01aed696c4a3650a71dfcf268ae80daae5455f2decee1fbfcce6b6264b",
+      "tools/nh_helper.py": "45c98fe394939ec500c37eba55f7a1e25b0b22a98303b26006951b9bf3eaacc6"
+    }
+  },
+  "wire_bindings": [
+    {
+      "phase": "actor",
+      "request_sha256": "3edd0d43a421cf6db138983919b670379ebc64dddf1215b570ae243ff3bbe5e9",
+      "response_sha256": "ae3f9cffa1fb888fd28b9afcde987b2754c834d1a938292bb8cf2d923aedd1f4",
+      "response_id": "QTwBa-78J9W68L0P_aXI6AI"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "1768c2b3fc789e6a36176e6cdfe8bf835628acdec11c9b0492bef6c5a8486b5c",
+      "response_sha256": "d40603ae258e937cc0baf1272411ebd316187b72863869213ba16c1cad546bc0",
+      "response_id": "ojwBa6mdFYuwvMcPqrrT-AU"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "74079eeeb84fabcaccb9f4fe3dba9519996ce4c5d62f7a96b17478140c01fb06",
+      "response_sha256": "a496fa82a8685d7181b8e7eb90d88f280050a21f9905f4ca1e3857d034baed9b",
+      "response_id": "3TwBa8azIITVkPIP89nW0Q8"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "f5e53333e4288ce5c0fd9e4b0a3bff3423fc64c2fc2781252c4ee4aacb05bef8",
+      "response_sha256": "61481505ab9cba6001e79661bef8ead2706abe3a561f09e4746d3a5482a89afb",
+      "response_id": "SjwBa6G0FJC1vMcPwMegyAw"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "2d53d6677d88a3a5e19fb65df13618130d0672a334335a602e4a7280cc0211b2",
+      "response_sha256": "cad988b6132962e38977a85be876147cebbc7e84cedc0fe70acf2507e4fe72e4",
+      "response_id": "fTwBa-nqPNaQ8L0PsOP24Qg"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "ad03ea2c6214c4040afd1140d081063522c4a9ebe444d0a499eb58c36db94c8a",
+      "response_sha256": "cb09357f5b1b282fe5789578a454e4b68ea19fab2c6928211f921353f9db9827",
+      "response_id": "XjwBa9DGB-fFodAP2IaZyA8"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "4dd2da43f265a8f3d802bd1cd20910da37912d7363e66a5c4a141835602a9a99",
+      "response_sha256": "580df317c8f91dbd5293c4e50dbb9f5e5e286a139df2fe2d3cb8e521fba1f7eb",
+      "response_id": "6TwBa9qvJsL3kPIPrcfRuQ0"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "4bbdf5e121eccea4b29d54ef834a76f8903b9d3338e3d54be9f3d254512e2ddd",
+      "response_sha256": "8db66130ebdb2bbabf56b6405b1d215001124bba0a4410a26e47a9ad63361092",
+      "response_id": "vTwBa4uONeOOvMcPrbamgQ4"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "17f403777ab07167beeb2f16c09f16319d214ecf0488ae27d48356979ad5e11b",
+      "response_sha256": "f48a52e1799b757f7e2a21ed6e281fea11076831b360b5a07be6b7a05930d624",
+      "response_id": "rTwBa4meHtDRodAP66fgkA0"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "023258780d940a676b4169d19a20cf9699d497e57272922615e835e20234244a",
+      "response_sha256": "7f41d2e1859c7e2edcc5f4a2dbc7427da11fac6905c33b9b66387bcc480443a3",
+      "response_id": "iTwBa8uQL6PFodAP4vyw2AQ"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "9c106ea87717b77962fd580674daeb3909b7e3ce2cb75a4b1baa4daf8420f2a2",
+      "response_sha256": "1f2c81c8e68ded44641a80a58d0708457ddffe40b1d1a5c43eafa1cd92d40fd1",
+      "response_id": "yjwBa9vWDdDRodAPl6mU8QU"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "7d7386e29b17f38a97f973a086dc8027da18ba84c175b6abeb1ec1d8a7524aae",
+      "response_sha256": "8cc40d82fa35c378640f0c2dc3cfb527ad66c0928b0c370a7e7b8e085939fe4b",
+      "response_id": "0jwBa9yjIN7jkPIPrpG3yQI"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "a5089677500d23b39d2d3989d2e1410b1be0f10415518559b57d101457ef61b9",
+      "response_sha256": "8e4dafce60b08f0c2c2c187ac74123d2449923d1e746f4443ee0295fc535b78c",
+      "response_id": "VzwBa9bKKqSS8L0Ph9G6iA0"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "ac352660936def0bd3abc353fb5c360385d74615bd0da272925318d9d132f6b1",
+      "response_sha256": "768b81312dc3309cfe9180049e68823884fa832c3f58e8c06d4775cd07b0ede8",
+      "response_id": "aTwBa_jpHt6C8L0Pz_ag8QU"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "2acf18b45c2246cd60f8ae172c208789ee2483266ed9c4bf34753bfb7186ea82",
+      "response_sha256": "5a3bbc0a4ffbf005b13ad36d4eebbf4b0800acd01e64be5a562fc6e0bf2d9128",
+      "response_id": "RjwBa_FjuOeh0A-M-5PYBA"
+    },
+    {
+      "phase": "actor",
+      "request_sha256": "a8fe6ebe7e31d1e7aed1a1fdf58bf682e7b72620499e806b61f6e6e51ece1679",
+      "response_sha256": "6534a82b0ee67129f6ce04653f499bbc42260e73bc6eac98392a44935536a4bd",
+      "response_id": "dTwBa96lJ7-D6tkP-t2RqA4"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "a3ee74d8dd77dc30d66a25f202092d0c189e3cf4887199f07ad039f09c86f129",
+      "response_sha256": "4189bfd5c0259af5fa84e6a5b480ddb0d54d41ff860d594bc445ec2f68a1d00f",
+      "response_id": "KT0Ba4X0O9ydur8PsYmLuQY"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "f7b4251c5131d399a8bb23a73ac6d7f1a13c7ebbaac9b49dcbe9dec3f959ad9e",
+      "response_sha256": "bbba3bb0d02c3d35da6b575c13b75591d465af4eb762be179ca213ad250389f1",
+      "response_id": "HD0Ba-7RC6DekPIPh7DE-Qs"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "2607899f5c5d26890ab50593847e78a2157540fc95c60fac97e783abd2932a86",
+      "response_sha256": "52039e3868a945688351ed17c8d53028952a2441ea81b70583ce404160275da1",
+      "response_id": "Cz0Ba7SUIcmZzLEPhMLWiA8"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "693de8de952a33fea8d97d14c6d9e8b4bc12cd8e50c698506667def9feaecd7a",
+      "response_sha256": "8c79a64f5a787826f1377c2cc5cbf33915b9e6ad7b0740ca9dd61f2c7c7f9e3c",
+      "response_id": "gD0Ba96YKK6vvMcPzp-kqAw"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "bc29225ef64a191a0029e313c15d2bd31a98a636bb2fefc3a5c04dfc32f1e7a8",
+      "response_sha256": "4da71314c3a5dd5c4c8a0256e97c607ee92ecf23072065348ec7fdc277c1851d",
+      "response_id": "RD0Ba_rRK8L3kPIPrcfRuQ0"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "dfd8ecbc298a21a902d669ca88470cefc868809dfaf4c784d15ad4ecd925ed19",
+      "response_sha256": "bd1cc8854b0db13870539a84ab527d5ea0c36cbd400fd6542b16c09305907ff6",
+      "response_id": "Ez0Ba5iTFK6LzLEP0bO2sAI"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "9583582ddd3ab900293bb67fd5d715dfc73843eaed4e23c35c6c173d3a3ecbe6",
+      "response_sha256": "1d74a9f78e4651134ec6f14b95ff9bf7f2c2c5acbf176680658b3136e351e2d7",
+      "response_id": "9TwBa4qQMNK68L0P7eHEoQE"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "ddaddfdd1ea4147265a55717a865658a62f684be8de035306e8eb5c2e586b1b1",
+      "response_sha256": "63320124b811e08f1ed625255cda98167d8a183e6f7e24bcf07e0b913d0664eb",
+      "response_id": "Pj0Ba4rkHMaI6tkPiJmS6A0"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "b366fc4af532279a09baa084f2a2021b5e5c96dcb72aac8048f4ad821cd32a02",
+      "response_sha256": "65a45f25d788ae15b2d5acfe83cfcab46b5c2cc835bd548f1b8708209922f6cb",
+      "response_id": "Nj0Ba4ilJaLCodAPybTz0Aw"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "10bed51b66f62c628d8f0340c76297bccc1a0efab32f23a45847c5d0cb9cded4",
+      "response_sha256": "e0e22495312445f58df0dc992ada3db848bab094742dd31bea1d43c187bca829",
+      "response_id": "_DwBa6XRKoOgur8PkM-OmQ0"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "68884d7872ec0075a6bceb70d7f72218aa2cc880b0b1b4ce4fea4bd6a8313b2b",
+      "response_sha256": "bc206f0456114265b45b03cc8a6c1259c7dee130002cf20596f327ff38541867",
+      "response_id": "Tj0Ba7y6OunEodAP_smpgQw"
+    },
+    {
+      "phase": "reflector",
+      "request_sha256": "99f868cd10d5290d9b5d95c36bc89b080baeb8c5144408c7808a093fbc44d495",
+      "response_sha256": "f0fafc656621bf8029399b5e33b7ae6e1d0c9e0eecb959b0b154c81f69a6aaf0",
+      "response_id": "VT0Ba7eHM9HCodAP4cqbkAQ"
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "d28a1afe80da0f8e097e116b9d1e80c0138d0c53a1563cc4f4c38685e57f0716",
+    "agent.py": "b8204390d837ccbae0a39cea3c5446d248c12a306c781a9ee8bf59b590a663c1",
+    "campaign.py": "d8fe3e2d35c5785e401cab08b9154a01d0c425b88a0ea1f0480985a4735ced4a",
+    "context.py": "db5a142416efad9e69caa9eca364e9cd97318f6f50804c0d82116d747cfb1f30",
+    "core.py": "ca4921426d90d71ca1e5b3668f771b5e36b95483213db799df7b3d3f9681bd2f",
+    "entrypoint_check.py": "506382c23b487cc02b9ad83eb756b6f6b72d1590afa2020cf6c511fe80b1f97a",
+    "environment.py": "ed1f3836aeba3569abf6072865ed77bf1efeba2e8256d2defcf12641c88dbdf3",
+    "game_server.py": "6f74f58343d633cea08c6f464a7d1abd607678c52aaef5920f75347a18fbd8be",
+    "google_client.py": "416ef80a340ab69add033d6243e4d51f02c595edd0a5e28c2cbb5c41261d4830",
+    "nethack.py": "61119442ccc0695895efda6103309061b957af5960b27548a203d2def1e41e0c",
+    "nethack_v3_protocol.py": "37e142d52a780e1483a6b41def1936990b79bf26219ccb0a3b10732c5683bdc0",
+    "nethack_v4_agent.py": "87b183bfc3ef7d2053ba6b779228c7fc45985b284f762f7d6027e8363a414969",
+    "nethack_v4_attempts.py": "b458b3aa2a549ad38de4dbd721b3af0ea73b7db173d9161db6abef6e3f63b76a",
+    "nethack_v4_campaign.py": "64355adbe2d911cf8bc61fc2b8e403564551a339efc68dd18e59a9cd9a8f8b9a",
+    "nethack_v4_challenge.py": "bc9ae5686a0356f8cfb910c04c4e18634ce279de4e38a72f4e854f2291efe740",
+    "nethack_v4_reflection.py": "5b7e6e48c3d72221234ebd1aa9614d0d86f407c3ff57f7abc98634d3eaeac743",
+    "nethack_v4_verifier.py": "8b102c690c162753bff45767a383e3e45e549f3c185ac83747e9f1903d2e08b4",
+    "nethack_workspace.py": "6d70177e376649f71cc3f2a24ce4b199dda2a638603486ace9e0576f4a99a759",
+    "runtime_utils.py": "50d4132a41c4b36aaf20d7b3b017c02a5cddd902707c73f407a2a91e0d256fc6",
+    "sandbox.py": "866e60da6abe586add32d3046b4bfc34b0c96f0e954a9699666776c4cfe20b43"
+  },
+  "game_image": "sha256:60647adefd9578a6d182f7742384a7bf03b622ca85e65ffd42341c7ea753c2bd",
+  "agent_image": "sha256:20dd5b1de4cd7a9347abea0770192379d51466ca032f4383851f88e998f058d9",
+  "active_game_sources_exact": [
+    "game_server.py",
+    "nethack_v4_challenge.py",
+    "nethack_v4_agent.py",
+    "nethack_v4_verifier.py",
+    "nethack_v4_attempts.py",
+    "nethack_v3_protocol.py",
+    "core.py",
+    "environment.py"
+  ],
+  "environment_backend": {
+    "character": "val-dwa-law-fem",
+    "gym_id": "NetHackChallenge-v0",
+    "libnethack_sha256": "205795e5a9f98415d7388b7a9acaabce9a55efb922a4be2322bdce34420af902",
+    "max_episode_steps": 50000,
+    "nle_module": "/usr/local/lib/python3.10/site-packages/nle/__init__.py",
+    "nle_version": "0.9.0+2984b0a",
+    "printable_action_count": 95,
+    "pynethack_sha256": "7d707ba5cdf1ee80085517bce62f9ccba558bfdde8cbe926b9beca54a2c69d77"
+  },
+  "completed_resume_new_api_requests": 0,
+  "observed_usage": {
+    "prompt_tokens": 935538,
+    "cached_input_tokens": 801522,
+    "output_tokens": 8264,
+    "thinking_tokens_already_in_output": 0,
+    "unknown_output_reservations": 0
+  },
+  "observed_cost_estimate_usd": 0.4308242000000001,
+  "limits": [
+    "CP0-40 and full two-hour games were not run.",
+    "No CP1 gameplay/performance improvement was measured.",
+    "Context rollover is regression-tested, not exercised by this short trajectory.",
+    "Other Gemini models are configuration options, not separately tested NetHack integrations.",
+    "Provider invoice/unknown outcomes are not fabricated; known test usage is an estimate at current list rates."
+  ]
+}

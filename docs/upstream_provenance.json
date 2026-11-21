@@ -1,0 +1,40 @@
+{
+  "repository": "HarmanDotpy/harness_scaling_laws",
+  "branch": "nethack-v4-yippee-native-20260921",
+  "commit": "132107ca3f875dec447985a04f3e00e58a0aab99",
+  "files": {
+    "nethack_v4_challenge.py": {
+      "upstream_sha256": "bc9ae5686a0356f8cfb910c04c4e18634ce279de4e38a72f4e854f2291efe740",
+      "extracted_sha256": "bc9ae5686a0356f8cfb910c04c4e18634ce279de4e38a72f4e854f2291efe740"
+    },
+    "nethack_v4_agent.py": {
+      "upstream_sha256": "87b183bfc3ef7d2053ba6b779228c7fc45985b284f762f7d6027e8363a414969",
+      "extracted_sha256": "87b183bfc3ef7d2053ba6b779228c7fc45985b284f762f7d6027e8363a414969"
+    },
+    "nethack_v4_reflection.py": {
+      "upstream_sha256": "1a1d8e71120ccf901b54b7db695846c7c7da72d663cf750c89a3e5e17a761932",
+      "extracted_sha256": "5b7e6e48c3d72221234ebd1aa9614d0d86f407c3ff57f7abc98634d3eaeac743"
+    },
+    "nethack_v4_campaign.py": {
+      "upstream_sha256": "64355adbe2d911cf8bc61fc2b8e403564551a339efc68dd18e59a9cd9a8f8b9a",
+      "extracted_sha256": "64355adbe2d911cf8bc61fc2b8e403564551a339efc68dd18e59a9cd9a8f8b9a"
+    },
+    "nethack_v4_attempts.py": {
+      "upstream_sha256": "b458b3aa2a549ad38de4dbd721b3af0ea73b7db173d9161db6abef6e3f63b76a",
+      "extracted_sha256": "b458b3aa2a549ad38de4dbd721b3af0ea73b7db173d9161db6abef6e3f63b76a"
+    },
+    "nethack_v4_verifier.py": {
+      "upstream_sha256": "8b102c690c162753bff45767a383e3e45e549f3c185ac83747e9f1903d2e08b4",
+      "extracted_sha256": "8b102c690c162753bff45767a383e3e45e549f3c185ac83747e9f1903d2e08b4"
+    },
+    "nethack_v3_protocol.py": {
+      "upstream_sha256": "37e142d52a780e1483a6b41def1936990b79bf26219ccb0a3b10732c5683bdc0",
+      "extracted_sha256": "37e142d52a780e1483a6b41def1936990b79bf26219ccb0a3b10732c5683bdc0"
+    },
+    "nethack_workspace.py": {
+      "upstream_sha256": "6d70177e376649f71cc3f2a24ce4b199dda2a638603486ace9e0576f4a99a759",
+      "extracted_sha256": "6d70177e376649f71cc3f2a24ce4b199dda2a638603486ace9e0576f4a99a759"
+    }
+  },
+  "changes": "NetHack-only extraction; package renamed; unrelated board-game core/environment removed; reflection runtime-tree helper relocated without logic changes."
+}
